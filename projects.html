@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Rotaract Club of Karpagam College of Engineering</title>
+  <meta name="description" content="Explore community service and youth leadership projects of the Rotaract Club of Karpagam College of Engineering." />
+  <meta name="rkce-api-url" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Projects</span></div>
+        <h1>Community Service &amp; Club Projects</h1>
+        <p class="lead">
+          Initiatives designed to create meaningful local impact in Coimbatore and build student leadership.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter projects by status">
+            <button type="button" class="filter-pill is-active" data-project-status="all">All Projects</button>
+            <button type="button" class="filter-pill" data-project-status="planned">Planned</button>
+            <button type="button" class="filter-pill" data-project-status="ongoing">Ongoing</button>
+            <button type="button" class="filter-pill" data-project-status="completed">Completed</button>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
+            <select id="projectCategoryFilter" class="form-control" style="width:auto;min-width:190px;" aria-label="Filter projects by category">
+              <option value="all">All Categories</option>
+              <option value="Community Service">Community Service</option>
+              <option value="Education & Literacy">Education &amp; Literacy</option>
+              <option value="Environment">Environment</option>
+              <option value="Health & Wellness">Health &amp; Wellness</option>
+              <option value="Leadership & Youth">Leadership &amp; Youth</option>
+            </select>
+            <div class="search-input-wrap">
+              <input type="search" id="projectSearch" class="form-control" placeholder="Search projects..." aria-label="Search projects" />
+            </div>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="grid grid-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/pages/projects.js"></script>
+</body>
+</html>

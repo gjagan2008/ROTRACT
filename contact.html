@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Rotaract Club of Karpagam College of Engineering</title>
+  <meta name="description" content="Contact the Rotaract Club of Karpagam College of Engineering, Coimbatore via email, social channels, or our enquiry form." />
+  <meta name="rkce-api-url" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact Us</span></div>
+        <h1>Contact Rotaract Club of KCE</h1>
+        <p class="lead">
+          Reach out for collaborations, Rotary partnerships, event enquiries, or student membership questions.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="detail-layout">
+          <div class="detail-panel">
+            <span class="eyebrow">Send an Enquiry</span>
+            <h2>Write to Us</h2>
+            <div id="contactFormStatus"></div>
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contactFullName">Full Name *</label>
+                  <input class="form-control" id="contactFullName" name="fullName" type="text" required placeholder="Your name" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactEmail">Email Address *</label>
+                  <input class="form-control" id="contactEmail" name="email" type="email" required placeholder="you@example.com" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactSubject">Subject *</label>
+                <input class="form-control" id="contactSubject" name="subject" type="text" required placeholder="How can we help?" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactMessage">Message *</label>
+                <textarea class="form-control" id="contactMessage" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" id="contactSubmitBtn">Send Message</button>
+            </form>
+          </div>
+
+          <aside class="detail-panel" style="background:var(--surface-paper);">
+            <span class="eyebrow">Official Details</span>
+            <h2>Connect Directly</h2>
+            <div style="display:grid;gap:16px;margin-top:14px;">
+              <div>
+                <strong style="color:var(--color-burgundy);display:block;">College Location</strong>
+                <span style="color:var(--text-secondary);">Karpagam College of Engineering, Coimbatore, Tamil Nadu, India</span>
+              </div>
+              <div>
+                <strong style="color:var(--color-burgundy);display:block;">Official Email</strong>
+                <a href="mailto:rotaractclubofkce@gmail.com">rotaractclubofkce@gmail.com</a>
+              </div>
+              <div>
+                <strong style="color:var(--color-burgundy);display:block;">Weekly Campus Meetings</strong>
+                <span style="color:var(--text-secondary);">Every Wednesday at 4:00 PM on campus</span>
+              </div>
+              <div>
+                <strong style="color:var(--color-burgundy);display:block;">Partner Rotary Club</strong>
+                <span style="color:var(--text-secondary);">Rotary Club of Coimbatore Spectrum</span>
+              </div>
+              <div>
+                <strong style="color:var(--color-burgundy);display:block;margin-bottom:8px;">Social Media</strong>
+                <div style="display:flex;flex-wrap:wrap;gap:10px;">
+                  <a href="https://www.instagram.com/rotaractkarpagam/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Instagram &nearr;</a>
+                  <a href="https://www.linkedin.com/company/rotaract-club-of-karpagam-college-of-engineering" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn &nearr;</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/pages/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Rotaract | Rotaract Club of Karpagam College of Engineering</title>
+  <meta name="description" content="Submit your membership interest to join the Rotaract Club of Karpagam College of Engineering." />
+  <meta name="rkce-api-url" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Join Rotaract</span></div>
+        <h1>Join Rotaract Club of KCE</h1>
+        <p class="lead">
+          Become part of the 2026–2027 <strong>Multiverse of Stardom</strong> term. Submit your interest below or visit our weekly Wednesday 4:00 PM campus meeting.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="detail-layout">
+          <div class="detail-panel">
+            <span class="eyebrow">Membership Interest Form</span>
+            <h2 style="margin-bottom:10px;">Express Your Interest</h2>
+            <p style="color:var(--text-secondary);">Fill in your academic and contact details. Our Secretary team will review your submission and follow up.</p>
+            <div id="joinFormStatus"></div>
+            <form id="joinRotaractForm" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="joinFullName">Full Name *</label>
+                <input class="form-control" id="joinFullName" name="fullName" type="text" required placeholder="Enter your full name" />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="joinEmail">Email Address *</label>
+                  <input class="form-control" id="joinEmail" name="email" type="email" required placeholder="student@example.com" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="joinPhone">Phone Number *</label>
+                  <input class="form-control" id="joinPhone" name="phone" type="tel" required placeholder="+91 9XXXXXXXXX" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="joinDepartment">Department *</label>
+                  <input class="form-control" id="joinDepartment" name="department" type="text" required placeholder="e.g., CSE, ECE, IT, MECH" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="joinYear">Year of Study *</label>
+                  <select class="form-control" id="joinYear" name="yearOfStudy" required>
+                    <option value="">Select Year</option>
+                    <option value="I Year">I Year</option>
+                    <option value="II Year">II Year</option>
+                    <option value="III Year">III Year</option>
+                    <option value="IV Year">IV Year</option>
+                    <option value="PG">PG</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="joinMessage">Why would you like to join Rotaract KCE? (Optional)</label>
+                <textarea class="form-control" id="joinMessage" name="message" rows="4" placeholder="Share your interests (community service, event management, design, communication, etc.)"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" id="joinSubmitBtn">Submit Membership Interest</button>
+            </form>
+          </div>
+
+          <aside class="detail-panel" style="background:var(--surface-paper);">
+            <span class="eyebrow">Meeting Schedule</span>
+            <h3>Come Meet Us in Person</h3>
+            <p style="color:var(--text-secondary);">
+              <strong>When:</strong> Every Wednesday at 4:00 PM<br />
+              <strong>Where:</strong> Karpagam College of Engineering Campus, Coimbatore<br />
+              <strong>Partner Club:</strong> Rotary Club of Coimbatore Spectrum
+            </p>
+            <hr style="border:0;border-top:1px solid var(--border-champagne);margin:20px 0;" />
+            <h4 style="font-size:1.15rem;margin-bottom:8px;">What Happens Next?</h4>
+            <ol style="padding-left:18px;color:var(--text-secondary);margin-bottom:0;">
+              <li style="margin-bottom:8px;">Your submission is saved directly for our executive board.</li>
+              <li style="margin-bottom:8px;">An orientation invite or reply is sent via email.</li>
+              <li>Attend a Wednesday 4:00 PM meeting to get started with projects and events.</li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/pages/join.js"></script>
+</body>
+</html>

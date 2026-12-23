@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Rotaract Club of Karpagam College of Engineering</title>
+  <meta name="description" content="Event photographs and visual highlights of the Rotaract Club of Karpagam College of Engineering." />
+  <meta name="rkce-api-url" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Gallery</span></div>
+        <h1>Club Gallery</h1>
+        <p class="lead">
+          Verified event photography and club snapshots. Click any item to view an enlarged preview.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter gallery by category">
+            <button type="button" class="filter-pill is-active" data-gallery-category="all">All</button>
+            <button type="button" class="filter-pill" data-gallery-category="Installation">Installation</button>
+            <button type="button" class="filter-pill" data-gallery-category="Community Service">Community Service</button>
+            <button type="button" class="filter-pill" data-gallery-category="Club Meetings">Club Meetings</button>
+            <button type="button" class="filter-pill" data-gallery-category="Fellowship">Fellowship</button>
+            <button type="button" class="filter-pill" data-gallery-category="Leadership">Leadership</button>
+          </div>
+        </div>
+
+        <div id="galleryGrid" class="grid grid-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Preview Modal -->
+  <div class="modal-backdrop" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="galleryModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="galleryModalTitle" style="font-size:1.4rem;margin:0;">Preview</h2>
+        <button type="button" class="modal-close" id="galleryModalClose" aria-label="Close preview">&times;</button>
+      </div>
+      <div class="modal-body" id="galleryModalBody"></div>
+    </div>
+  </div>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/pages/gallery.js"></script>
+</body>
+</html>

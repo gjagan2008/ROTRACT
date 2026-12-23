@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Achievements | Rotaract Club of Karpagam College of Engineering</title>
+  <meta name="description" content="Verified awards, recognitions, and club milestones of the Rotaract Club of Karpagam College of Engineering." />
+  <meta name="rkce-api-url" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Achievements</span></div>
+        <h1>Achievements &amp; Milestones</h1>
+        <p class="lead">
+          Verified recognitions, citations, and milestones. Placeholder cards are clearly marked until administrators replace them with verified records.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter achievements by category">
+            <button type="button" class="filter-pill is-active" data-achievement-category="all">All</button>
+            <button type="button" class="filter-pill" data-achievement-category="Club Milestone">Club Milestone</button>
+            <button type="button" class="filter-pill" data-achievement-category="District Recognition">District Recognition</button>
+            <button type="button" class="filter-pill" data-achievement-category="Rotary Citation">Rotary Citation</button>
+            <button type="button" class="filter-pill" data-achievement-category="Community Impact">Community Impact</button>
+          </div>
+        </div>
+
+        <div id="achievementsGrid" class="grid grid-2"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/pages/achievements.js"></script>
+</body>
+</html>

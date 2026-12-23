@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login | Rotaract Club of KCE</title>
+  <meta name="rkce-api-url" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css" />
+</head>
+<body>
+  <main class="admin-login-shell">
+    <section class="admin-login-card" aria-labelledby="adminLoginHeading">
+      <div style="text-align:center;margin-bottom:24px;">
+        <div class="wordmark" style="align-items:center;">
+          <span class="wordmark-main">ROTARACT KCE</span>
+          <span class="wordmark-sub">Private Admin Portal</span>
+        </div>
+        <h1 id="adminLoginHeading" style="font-size:2rem;margin-top:16px;margin-bottom:6px;">Administrator Sign In</h1>
+        <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:0;">
+          Authorized office bearers and content editors only.
+        </p>
+      </div>
+
+      <div id="loginStatus"></div>
+
+      <form id="adminLoginForm" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="loginEmail">Admin Email</label>
+          <input class="form-control" id="loginEmail" name="email" type="email" required autocomplete="email" placeholder="rotaractclubofkce@gmail.com" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="loginPassword">Password</label>
+          <input class="form-control" id="loginPassword" name="password" type="password" required autocomplete="current-password" placeholder="Enter your password" />
+        </div>
+        <button type="submit" class="btn btn-primary" id="loginBtn" style="width:100%;">Sign In to Dashboard</button>
+      </form>
+
+      <div style="margin-top:22px;padding-top:16px;border-top:1px solid var(--border-champagne);text-align:center;">
+        <a href="../index.html" style="font-size:0.88rem;font-weight:600;">&larr; Return to Public Website</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/pages/admin-login.js"></script>
+</body>
+</html>
